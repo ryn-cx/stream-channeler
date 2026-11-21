@@ -1,4 +1,3 @@
-# stream-channeler
-Future location of open source elements of Stream Channeler.
+# [Stream Channeler Multiplatform Application](https://github.com/ryn-cx/stream-channeler-multiplatform)
 
-Until it is implemented check out https://streamchanneler.com/
+# Stream Channeler Android App - Coming Soon!
